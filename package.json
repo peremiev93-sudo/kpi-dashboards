@@ -1,0 +1,31 @@
+{
+  "name": "thinkclicks-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack ThinkClicks website clone with React frontend and Node.js backend",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd thinkclicks-backend && npm run dev",
+    "client": "cd thinkclicks-clone && npm start",
+    "build": "cd thinkclicks-clone && npm run build",
+    "install-server": "cd thinkclicks-backend && npm install",
+    "install-client": "cd thinkclicks-clone && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "seed": "cd thinkclicks-backend && node seeder.js",
+    "start": "cd thinkclicks-backend && npm start"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "fullstack",
+    "admin-panel",
+    "business-website"
+  ],
+  "author": "ThinkClicks Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
